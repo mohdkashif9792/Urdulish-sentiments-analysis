@@ -1,4 +1,4 @@
-# Hinglish Sentiment Analysis
+# Urdulish Sentiment Analysis
 
 This project trains a text classifier for three sentiment classes:
 
