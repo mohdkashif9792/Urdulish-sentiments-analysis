@@ -1,0 +1,4 @@
+text,detected_script,clean_text,predicted_label,sentiment,confidence
+aaj mood bahut accha hai,Roman Urdu / Hinglish,aaj mood bohat acha hai,1,Neutral,0.4837
+ye service thik thak thi,Roman Urdu / Hinglish,ye service thik thak thi,1,Neutral,0.6513
+movie bakwas thi,Roman Urdu / Hinglish,movie bakwas thi,1,Neutral,0.5819
